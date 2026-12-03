@@ -1,0 +1,53 @@
+*
+{
+    box-sizing: border-box;
+  
+}
+
+body
+{
+   background: linear-gradient(45deg, #774D78 0%,#AF8EB1 80%) no-repeat fixed;
+   color: white;
+   justify-content: center;
+   text-align: center;
+   font-family: "Urbanist", sans-serif;
+   font-optical-sizing: auto;
+}
+h3{
+    font-size: 35px;
+    text-align: center;
+   
+}
+#service
+{
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    background: #382438;
+    color: white;
+    box-shadow: 0px 4px 10px 0px rgba(244, 244, 244, 0.25);
+    width: 150px;
+}
+#service option
+{
+    background:#AF8EB1;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+input
+{
+ padding: 10px;
+ border-radius: 5px;
+ outline: none;
+ border: none;
+ box-shadow: 0px 4px 10px 0px rgba(244, 244, 244, 0.25);
+ text-align: center;
+}
+#nor
+{
+   font-size: 24px; 
+}
